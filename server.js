@@ -101,7 +101,7 @@ function adminAuth(req, res, next) {
   next();
 }
 app.get("/admin", (_req, res) => {
-  res.sendFile(path.join(__dirname, "admin", "admin.html"));
+  res.sendFile(path.join(__dirname, "public", "admin.html"));
 });
 
 app.post("/api/admin/login", (req, res) => {

@@ -67,3 +67,19 @@
 .open-link:hover{background:#eaf6ed}
 @media(max-width:600px){.gift-box-art{transform:scale(.9)}.gift-screen{padding:25px 14px}.gift-instruction{font-size:14px}}
 @media(prefers-reduced-motion:reduce){.gift-box-art,.gift-tap-label,.gift-sparkle{animation:none!important}}
+body{
+      /* BACKGROUND PICTURE: CHANGE THE FILENAME HERE */
+    background-color: #09251c;
+    background-image:
+        linear-gradient(
+            rgba(4, 25, 17, 0.48),
+            rgba(4, 25, 17, 0.48)
+        ),
+        url("kelvin.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    min-height: 100vh;
+}

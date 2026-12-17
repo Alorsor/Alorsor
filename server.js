@@ -100,7 +100,9 @@ function adminAuth(req, res, next) {
   }
   next();
 }
-app.get("/admin", (_req, res) => res.sendFile(path.join(PUBLIC_DIR, "admin.html")));
+app.get("/admin", (_req, res) => {
+  res.sendFile(path.join(__dirname, "admin", "admin.html"));
+});
 
 app.post("/api/admin/login", (req, res) => {
   if (!ADMIN_PASSWORD || !ADMIN_SESSION_SECRET) {
